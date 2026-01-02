@@ -1,0 +1,14 @@
+# Ignore data files
+data/*.csv
+
+# Ignore python cache
+__pycache__/
+*.pyc
+
+# Ignore virtual environments
+venv/
+.env
+
+# Jupyter Notebook temporary files
+.virtual_documents/
+.ipynb_checkpoints/
