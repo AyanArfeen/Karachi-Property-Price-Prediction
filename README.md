@@ -11,7 +11,7 @@ Basically, I took a dataset of Karachi listings, cleaned up the messy parts, and
 
 ### 📂 What's inside the repo?
 I've kept the structure pretty simple:
-
+```
 .
 ├── app.py                     # The Streamlit frontend
 ├── requirements.txt           # Libraries needed to run this
@@ -21,6 +21,7 @@ I've kept the structure pretty simple:
 ├── notebook/                  # Where I did the data cleaning & testing
 │   └── karachi_property_prediction.ipynb
 └── screenshots/               # Just some UI previews
+```
 
 ### Key Stuff:
 - Web interface is built on Streamlit (Super easy to use).
